@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    />
+  </head>
+  <body class="bg-[#05071e]">
+    <div
+      id="loader"
+      class="fixed inset-0 flex items-center justify-center bg-white z-50"
+    >
+      <div class="flex flex-col items-center">
+        <!-- Spinner -->
+        <div
+          class="w-16 h-16 border-4 border-red-400 border-dashed rounded-full animate-spin"
+        ></div>
+        <p class="mt-4 text-lg text-[#193838]">Loading... Please wait</p>
+      </div>
+    </div>
+    <!-- nava baar  -->
+    <div class="m-auto container">
+      <header class="mt-5 w-full max-w-[1300px] m-auto">
+        <nav
+          class="bg-[#1a1832] px-6 py-3 flex items-center justify-between rounded-full"
+        >
+          <!-- Logo -->
+          <div class="text-[#ffffff] font-bold text-xl">Clarity</div>
+
+          <!-- Hamburger Button (Mobile) -->
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#ffffff] focus:outline-none">
+              <svg
+                class="w-7 h-7"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Menu (Desktop) -->
+          <ul
+            id="menu"
+            class="hidden lg:flex items-center space-x-8 text-[#ffffff] text-sm md:text-base"
+          >
+            <li>
+              <a
+                href="#"
+                class="relative pb-1 hover:border-b-2 hover:border-[#524dd3]"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative pb-1 hover:border-b-2 hover:border-[#524dd3]"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative pb-1 hover:border-b-2 hover:border-[#524dd3]"
+                >Services</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative pb-1 hover:border-b-2 hover:border-[#524dd3]"
+                >Portfolio</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative pb-1 hover:border-b-2 hover:border-[#524dd3]"
+                >Team</a
+              >
+            </li>
+
+            <!-- Dropdown -->
+            <li class="relative group">
+              <button
+                class="flex items-center space-x-1 pb-1 hover:border-b-2 hover:border-[#524dd3]"
+              >
+                <span>Dropdown</span>
+                <svg
+                  class="w-4 h-4 mt-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <!-- Dropdown Menu (Desktop) -->
+              <ul
+                class="absolute left-0 mt-2 hidden group-hover:block bg-[#2a2742] text-[#ffffff] rounded-md shadow-lg w-40"
+              >
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-[#524dd3]"
+                    >Dropdown 1</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-[#524dd3]"
+                    >Dropdown 2</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-[#524dd3]"
+                    >Dropdown 3</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-[#524dd3]"
+                    >Dropdown 4</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-[#524dd3]"
+                    >Dropdown 5</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <a
+                href="#"
+                class="relative pb-1 hover:border-b-2 hover:border-[#524dd3]"
+                >Contact</a
+              >
+            </li>
+          </ul>
+
+          <!-- Button -->
+          <button
+            class="hidden lg:block bg-[#524dd3] text-[#ffffff] px-4 py-2 rounded-full hover:bg-[#524dd3]"
+          >
+            Get Started
+          </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu"
+          class="hidden lg:hidden bg-[#1a1832] text-[#ffffff] rounded-md mt-2 px-6 py-4 space-y-3"
+        >
+          <a href="#" class="block hover:text-indigo-400">Home</a>
+          <a href="#" class="block hover:text-indigo-400">About</a>
+          <a href="#" class="block hover:text-indigo-400">Services</a>
+          <a href="#" class="block hover:text-indigo-400">Portfolio</a>
+          <a href="#" class="block hover:text-indigo-400">Team</a>
+
+          <!-- Dropdown for Mobile -->
+          <details class="group">
+            <summary class="cursor-pointer hover:text-[#524dd3]">
+              Dropdown
+            </summary>
+            <ul class="pl-4 mt-2 space-y-1">
+              <li>
+                <a href="#" class="block hover:text-[#524dd3]">Dropdown 1</a>
+              </li>
+              <li>
+                <a href="#" class="block hover:text-[#524dd3]">Dropdown 2</a>
+              </li>
+              <li>
+                <a href="#" class="block hover:text-[#524dd3]">Dropdown 3</a>
+              </li>
+              <li>
+                <a href="#" class="block hover:text-[#524dd3]">Dropdown 4</a>
+              </li>
+              <li>
+                <a href="#" class="block hover:text-[#524dd3]">Dropdown 5</a>
+              </li>
+            </ul>
+          </details>
+
+          <a href="#" class="block hover:text-[#524dd3]">Contact</a>
+          <button
+            class="bg-[#524dd3] w-full py-2 rounded-full hover:bg-[#524dd3]"
+          >
+            Get Started
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Transform Your Digital Presence  -->
+    <div class="container m-auto">
+      <section class="bg-[#05071e] text-[#ffffff] py-12 md:py-16 mt-5">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 items-center"
+        >
+          <!-- Left Content -->
+          <div class="text-center md:text-left">
+            <h1
+              class="text-3xl sm:text-4xl md:text-5xl font-bold leading-snug md:leading-tight mb-6"
+            >
+              Transform Your Digital <br class="hidden sm:block" />
+              Presence
+            </h1>
+            <p class="text-base sm:text-lg text-[#dbdbe0] mb-8">
+              We create innovative digital solutions that drive growth and
+              elevate your brand. From web development to digital marketing,
+              we're your partners in digital transformation.
+            </p>
+
+            <!-- Buttons -->
+            <div
+              class="flex flex-col sm:flex-row gap-4 mb-10 justify-center md:justify-start"
+            >
+              <a
+                href="#"
+                class="bg-[#524dd3] hover:bg-[#403dc1] text-[#ffffff] px-6 py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300 text-center"
+              >
+                Get Started
+              </a>
+              <a
+                href="#"
+                class="border border-indigo-500 text-[#524dd3] hover:bg-[#524dd3] hover:text-[#ffffff] px-6 py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300 text-center"
+              >
+                Our Work
+              </a>
+            </div>
+
+            <!-- Stats -->
+            <div
+              class="flex flex-col sm:flex-row sm:justify-center md:justify-start gap-6 sm:gap-10"
+            >
+              <div class="text-center md:text-left">
+                <p class="text-2xl sm:text-3xl font-bold text-[#524dd3]">150</p>
+                <p class="text-gray-400 text-sm sm:text-base">
+                  Projects Completed
+                </p>
+              </div>
+              <div class="text-center md:text-left">
+                <p class="text-2xl sm:text-3xl font-bold text-[#524dd3]">95%</p>
+                <p class="text-gray-400 text-sm sm:text-base">
+                  Client Satisfaction
+                </p>
+              </div>
+              <div class="text-center md:text-left">
+                <p class="text-2xl sm:text-3xl font-bold text-[#524dd3]">24</p>
+                <p class="text-gray-400 text-sm sm:text-base">Team Members</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Image -->
+          <div class="flex justify-center md:justify-end">
+            <img
+              src="./Image/earth.webp"
+              alt="Digital Brain"
+              class="w-[90%] sm:w-[400px] md:w-[500px] lg:w-[600px] xl:w-[700px] h-auto animate-pulse"
+            />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Innovative Solutions for a Digital-First World -->
+    <div class="container m-auto">
+      <section class="bg-[#0a0a2a] text-white py-12 md:py-16 relative">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+        >
+          <!-- Left Content -->
+          <div class="text-center md:text-left">
+            <p
+              class="uppercase text-[#524dd3] font-semibold mb-3 text-sm sm:text-base"
+            >
+              Discover Our Story
+            </p>
+            <h2
+              class="text-2xl sm:text-3xl md:text-5xl font-bold mb-6 leading-snug md:leading-tight"
+            >
+              Innovative Solutions for a Digital-First World
+            </h2>
+            <p class="text-gray-300 mb-6 text-sm sm:text-base">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+
+            <!-- List with check icons -->
+            <ul class="space-y-4 mb-8 text-left">
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 flex items-center justify-center rounded-full bg-[#524dd3] shrink-0"
+                >
+                  <i class="ri-check-line text-[#05071e] font-bold"></i>
+                </span>
+                <span class="font-medium text-sm sm:text-base">
+                  Excepteur sint occaecat cupidatat non proident.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 flex items-center justify-center rounded-full bg-[#524dd3] shrink-0"
+                >
+                  <i class="ri-check-line text-[#05071e] font-bold"></i>
+                </span>
+                <span class="font-medium text-sm sm:text-base">
+                  Nemo enim ipsam voluptatem quia voluptas sit.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 flex items-center justify-center rounded-full bg-[#524dd3] shrink-0"
+                >
+                  <i class="ri-check-line text-[#05071e] font-bold"></i>
+                </span>
+                <span class="font-medium text-sm sm:text-base">
+                  Duis aute irure dolor in reprehenderit in voluptate velit.
+                </span>
+              </li>
+            </ul>
+
+            <!-- Button -->
+            <a
+              href="#"
+              class="inline-block bg-[#524dd3] hover:bg-[#403dc1] text-white px-6 sm:px-8 py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300 text-sm sm:text-base"
+            >
+              Discover More
+            </a>
+          </div>
+
+          <!-- Right Images & Stats -->
+          <div class="relative flex justify-center md:justify-end">
+            <!-- Top image -->
+            <img
+              src="./Image/about-9.webp"
+              alt="Office meeting"
+              class="rounded-xl shadow-lg w-[90%] sm:w-[400px] md:w-[450px] lg:w-[500px] h-auto relative z-10"
+            />
+
+            <!-- Bottom overlapping image -->
+            <img
+              src="./Image/about-square-8.webp"
+              alt="Teamwork"
+              class="rounded-xl shadow-lg w-[50%] sm:w-[200px] md:w-[250px] absolute bottom-[-40px] left-4 z-20"
+            />
+
+            <!-- Stats Card -->
+            <div
+              class="absolute top-2 right-2 w-[80%] sm:w-[260px] bg-[#141432] rounded-xl px-4 sm:px-6 py-4 shadow-lg z-30"
+            >
+              <div
+                class="flex flex-col sm:flex-row gap-6 text-center sm:text-left"
+              >
+                <div>
+                  <p class="text-xl sm:text-2xl font-bold text-[#524dd3]">
+                    20+
+                  </p>
+                  <p class="text-gray-300 text-sm sm:text-base">
+                    Years of Expertise
+                  </p>
+                </div>
+                <div>
+                  <p class="text-xl sm:text-2xl font-bold text-[#524dd3]">
+                    500+
+                  </p>
+                  <p class="text-gray-300 text-sm sm:text-base">
+                    Happy Clients
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Services or   -->
+    <div class="container m-auto">
+      <section class="text-center py-12 sm:py-16 px-4 sm:px-6 md:px-8">
+        <!-- Heading -->
+        <h2
+          class="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 sm:mb-4 text-white"
+        >
+          Services
+        </h2>
+
+        <!-- Sub Text -->
+        <p
+          class="text-gray-400 max-w-md sm:max-w-lg md:max-w-xl mx-auto text-sm sm:text-base md:text-lg leading-relaxed"
+        >
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </section>
+    </div>
+
+    <!-- box hover shadow-lg  -->
+    <div class="container m-auto">
+      <!-- Services Cards -->
+      <section class="max-w-7xl mx-auto px-4 pb-20">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- Card 1 -->
+          <div
+            class="group relative bg-[#524dd3]/15 backdrop-brightness-50 rounded-2xl p-6 sm:p-8 transition-all duration-300 transform hover:scale-105 hover:shadow-[0_20px_30px_rgba(0,0,0,0.4)] hover:-translate-y-2 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <!-- Badge -->
+            <span
+              class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-[#ff6b6b] to-[#ff8e53] text-xs font-bold px-4 py-1 rounded-full shadow-md text-white"
+            >
+              MOST POPULAR
+            </span>
+
+            <!-- Icon -->
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 bg-[#524dd3] rounded-xl flex items-center justify-center mx-auto mb-6 transform transition-transform duration-300 group-hover:scale-125"
+            >
+              <i class="ri-palette-line text-4xl sm:text-5xl text-white"></i>
+            </div>
+
+            <!-- Title -->
+            <h3
+              class="text-lg sm:text-xl font-semibold text-white text-center mb-3 hover:text-[#524dd3]"
+            >
+              Brand Identity Design
+            </h3>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-center text-sm sm:text-base mb-6">
+              Donec vel sapien augue integer urna vel turpis cursus porta
+              aliquam ligula eget ultricies.
+            </p>
+
+            <!-- Link -->
+            <div class="text-center">
+              <a
+                href="#"
+                class="text-[#524dd3] font-medium inline-flex items-center gap-1 hover:underline"
+              >
+                Learn More <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+
+          <div
+            class="group relative bg-[#524dd3]/15 backdrop-brightness-50 rounded-2xl p-6 sm:p-8 transition-all duration-300 transform hover:scale-105 hover:shadow-[0_20px_30px_rgba(0,0,0,0.4)] hover:-translate-y-2 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <!-- Icon -->
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 bg-[#524dd3] rounded-xl flex items-center justify-center mx-auto mb-6 transform transition-transform duration-300 group-hover:scale-125"
+            >
+              <i class="ri-building-4-line text-4xl sm:text-5xl text-white"></i>
+            </div>
+
+            <!-- Title -->
+            <h3
+              class="text-lg sm:text-xl font-semibold text-white text-center mb-3 hover:text-[#524dd3]"
+            >
+              UI/UX Design
+            </h3>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-center text-sm sm:text-base mb-6">
+              Mauris blandit aliquet elit eget tincidunt nibh pulvinar rutrum
+              tellus pellentesque eu.
+            </p>
+
+            <!-- Link -->
+            <div class="text-center">
+              <a
+                href="#"
+                class="text-[#524dd3] font-medium inline-flex items-center gap-1 hover:underline"
+              >
+                Learn More <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="group relative bg-[#524dd3]/15 backdrop-brightness-50 rounded-2xl p-6 sm:p-8 transition-all duration-300 transform hover:scale-105 hover:shadow-[0_20px_30px_rgba(0,0,0,0.4)] hover:-translate-y-2 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <!-- Icon -->
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 bg-[#524dd3] rounded-xl flex items-center justify-center mx-auto mb-6 transform transition-transform duration-300 group-hover:scale-125"
+            >
+              <i
+                class="ri-code-s-slash-line text-4xl sm:text-5xl text-white"
+              ></i>
+            </div>
+
+            <!-- Title -->
+            <h3
+              class="text-lg sm:text-xl font-semibold text-white text-center mb-3 hover:text-[#524dd3]"
+            >
+              Web Development
+            </h3>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-center text-sm sm:text-base mb-6">
+              Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+              posuere cubilia curae.
+            </p>
+
+            <!-- Link -->
+            <div class="text-center">
+              <a
+                href="#"
+                class="text-[#524dd3] font-medium inline-flex items-center gap-1 hover:underline"
+              >
+                Learn More <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="group relative bg-[#524dd3]/15 backdrop-brightness-50 rounded-2xl p-6 sm:p-8 transition-all duration-300 transform hover:scale-105 hover:shadow-[0_20px_30px_rgba(0,0,0,0.4)] hover:-translate-y-2 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <!-- Icon -->
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 bg-[#524dd3] rounded-xl flex items-center justify-center mx-auto mb-6 transform transition-transform duration-300 group-hover:scale-125"
+            >
+              <i class="ri-smartphone-line text-4xl sm:text-5xl text-white"></i>
+            </div>
+
+            <!-- Title -->
+            <h3
+              class="text-lg sm:text-xl font-semibold text-white text-center mb-3 hover:text-[#524dd3]"
+            >
+              Mobile App Design
+            </h3>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-center text-sm sm:text-base mb-6">
+              Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet
+              non curabitur gravida.
+            </p>
+
+            <!-- Link -->
+            <div class="text-center">
+              <a
+                href="#"
+                class="text-[#524dd3] font-medium inline-flex items-center gap-1 hover:underline"
+              >
+                Learn More <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="group relative bg-[#524dd3]/15 backdrop-brightness-50 rounded-2xl p-6 sm:p-8 transition-all duration-300 transform hover:scale-105 hover:shadow-[0_20px_30px_rgba(0,0,0,0.4)] hover:-translate-y-2 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <!-- Icon -->
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 bg-[#524dd3] rounded-xl flex items-center justify-center mx-auto mb-6 transform transition-transform duration-300 group-hover:scale-125"
+            >
+              <i class="ri-megaphone-line text-4xl sm:text-5xl text-white"></i>
+            </div>
+
+            <!-- Title -->
+            <h3
+              class="text-lg sm:text-xl font-semibold text-white text-center mb-3 hover:text-[#524dd3]"
+            >
+              Digital Marketing
+            </h3>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-center text-sm sm:text-base mb-6">
+              Sed porttitor lectus nibh donec sollicitudin molestie malesuada
+              proin eget tortor risus.
+            </p>
+
+            <!-- Link -->
+            <div class="text-center">
+              <a
+                href="#"
+                class="text-[#524dd3] font-medium inline-flex items-center gap-1 hover:underline"
+              >
+                Learn More <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="group relative bg-[#524dd3]/15 backdrop-brightness-50 rounded-2xl p-6 sm:p-8 transition-all duration-300 transform hover:scale-105 hover:shadow-[0_20px_30px_rgba(0,0,0,0.4)] hover:-translate-y-2 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <!-- Icon -->
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 bg-[#524dd3] rounded-xl flex items-center justify-center mx-auto mb-6 transform transition-transform duration-300 group-hover:scale-125"
+            >
+              <i class="ri-search-line text-4xl sm:text-5xl text-white"></i>
+            </div>
+
+            <!-- Title -->
+            <h3
+              class="text-lg sm:text-xl font-semibold text-white text-center mb-3 hover:text-[#524dd3]"
+            >
+              SEO Optimization
+            </h3>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-center text-sm sm:text-base mb-6">
+              Curabitur arcu erat accumsan id imperdiet et porttitor at sem
+              pellentesque habitant morbi.
+            </p>
+
+            <!-- Link -->
+            <div class="text-center">
+              <a
+                href="#"
+                class="text-[#524dd3] font-medium inline-flex items-center gap-1 hover:underline"
+              >
+                Learn More <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Ready to Transform Your Digital Presence?  -->
+    <div class="container mx-auto px-4">
+      <section
+        class="bg-gradient-to-r from-[#0c0c2d] to-[#121232] py-10 text-center text-white rounded-2xl my-10 sm:mx-4 md:mx-16 lg:mx-32"
+      >
+        <div class="max-w-2xl mx-auto px-2 sm:px-4">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+            Ready to Transform Your Digital Presence?
+          </h2>
+          <p class="text-base sm:text-lg text-gray-300 mb-8">
+            Let's discuss your project and create something amazing together
+          </p>
+          <a
+            href="#contact"
+            class="inline-block bg-[#524dd3] hover:bg-[#524dd3] text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-300 ease-in-out hover:shadow-xl"
+          >
+            Get Started Today
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Portfolio -->
+    <div class="container mx-auto px-4">
+      <section class="text-center py-12 sm:py-16 px-2 sm:px-4">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-white">
+          Portfolio
+        </h2>
+        <p
+          class="text-sm sm:text-base md:text-lg text-gray-400 max-w-xs sm:max-w-md md:max-w-xl mx-auto"
+        >
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </section>
+    </div>
+
+    <!-- All Projects Web Design Mobile Apps Branding -->
+    <div class="container mx-auto px-4">
+      <!-- Buttons -->
+      <section class="max-w-7xl mx-auto pb-20">
+        <div
+          class="flex flex-wrap gap-3 sm:gap-4 justify-center bg-[#0b0c24] p-4 sm:p-6 rounded-xl"
+        >
+          <!-- Active Button -->
+          <button
+            class="px-4 py-2 sm:px-5 sm:py-2 rounded-full bg-[#5b4fff] text-white font-semibold shadow-lg shadow-[#5b4fff]/30 transition"
+          >
+            All Projects
+          </button>
+          <!-- Inactive Buttons -->
+          <button
+            class="px-4 py-2 sm:px-5 sm:py-2 rounded-full bg-transparent text-white border border-white/10 hover:bg-white/10 transition"
+          >
+            Web Design
+          </button>
+          <button
+            class="px-4 py-2 sm:px-5 sm:py-2 rounded-full bg-transparent text-white border border-white/10 hover:bg-white/10 transition"
+          >
+            Mobile Apps
+          </button>
+          <button
+            class="px-4 py-2 sm:px-5 sm:py-2 rounded-full bg-transparent text-white border border-white/10 hover:bg-white/10 transition"
+          >
+            Branding
+          </button>
+          <button
+            class="px-4 py-2 sm:px-5 sm:py-2 rounded-full bg-transparent text-white border border-white/10 hover:bg-white/10 transition"
+          >
+            UI/UX
+          </button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 mt-8"
+        >
+          <!-- Card 1 -->
+          <div
+            class="bg-[#13141a] rounded-2xl overflow-hidden shadow-md hover:shadow-white/20 transition-shadow duration-300 group transform hover:scale-105 hover:-translate-y-1 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="./Image/portfolio-7.webp"
+                alt="Project Image"
+                class="w-full h-64 sm:h-56 md:h-60 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-4 sm:p-5 text-white">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-sm sm:text-xs md:text-sm px-2 py-1 bg-[rgba(82,82,92,0.5)] font-bold text-[#524dd3] rounded-full"
+                  >WEB DESIGN</span
+                >
+                <span class="text-sm text-[#fbbf24]"
+                  >4.8 <i class="ri-star-fill"></i
+                ></span>
+              </div>
+              <h3 class="text-lg sm:text-xl md:text-xl font-semibold">
+                Digital Innovation Platform
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 mt-2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >React</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Node.js</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >AWS</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-[#13141a] rounded-2xl overflow-hidden shadow-md hover:shadow-white/20 transition-shadow duration-300 group transform hover:scale-105 hover:-translate-y-1 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="./Image/portfolio-8.webp"
+                alt="Project Image"
+                class="w-full h-64 sm:h-56 md:h-60 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-4 sm:p-5 text-white">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-sm sm:text-xs md:text-sm px-2 py-1 bg-[rgba(82,82,92,0.5)] font-bold text-[#524dd3] rounded-full"
+                  >Mobile App</span
+                >
+                <span class="text-sm text-[#fbbf24]"
+                  >4.9 <i class="ri-star-fill"></i
+                ></span>
+              </div>
+              <h3 class="text-lg sm:text-xl md:text-xl font-semibold">
+                Smart Productivity App
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 mt-2">
+                Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+                posuere cubilia curae.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Flutter</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Firebase</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >AI</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-[#13141a] rounded-2xl overflow-hidden shadow-md hover:shadow-white/20 transition-shadow duration-300 group transform hover:scale-105 hover:-translate-y-1 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="./Image/portfolio-9.webp"
+                alt="Project Image"
+                class="w-full h-64 sm:h-56 md:h-60 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-4 sm:p-5 text-white">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-sm sm:text-xs md:text-sm px-2 py-1 bg-[rgba(82,82,92,0.5)] font-bold text-[#524dd3] rounded-full"
+                  >Branding</span
+                >
+                <span class="text-sm text-[#fbbf24]"
+                  >5.0 <i class="ri-star-fill"></i
+                ></span>
+              </div>
+              <h3 class="text-lg sm:text-xl md:text-xl font-semibold">
+                Modern Brand Identity
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 mt-2">
+                Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+                Curabitur arcu erat, accumsan id.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Illustrator</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Figma</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Brand</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-[#13141a] rounded-2xl overflow-hidden shadow-md hover:shadow-white/20 transition-shadow duration-300 group transform hover:scale-105 hover:-translate-y-1 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="./Image/portfolio-10.webp"
+                alt="Project Image"
+                class="w-full h-64 sm:h-56 md:h-60 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-4 sm:p-5 text-white">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-sm sm:text-xs md:text-sm px-2 py-1 bg-[rgba(82,82,92,0.5)] font-bold text-[#524dd3] rounded-full"
+                  >UI/UX</span
+                >
+                <span class="text-sm text-[#fbbf24]"
+                  >4.7<i class="ri-star-fill"></i
+                ></span>
+              </div>
+              <h3 class="text-lg sm:text-xl md:text-xl font-semibold">
+               SaaS Dashboard Design
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 mt-2">
+               Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Figma</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Prototyping</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >UX</span
+                >
+              </div>
+            </div>
+          </div>
+
+           <!-- Card 5 -->
+          <div
+            class="bg-[#13141a] rounded-2xl overflow-hidden shadow-md hover:shadow-white/20 transition-shadow duration-300 group transform hover:scale-105 hover:-translate-y-1 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="./Image/portfolio-11.webp"
+                alt="Project Image"
+                class="w-full h-64 sm:h-56 md:h-60 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-4 sm:p-5 text-white">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-sm sm:text-xs md:text-sm px-2 py-1 bg-[rgba(82,82,92,0.5)] font-bold text-[#524dd3] rounded-full"
+                  >E-commerce</span
+                >
+                <span class="text-sm text-[#fbbf24]"
+                  >4.6<i class="ri-star-fill"></i
+                ></span>
+              </div>
+              <h3 class="text-lg sm:text-xl md:text-xl font-semibold">
+              E-commerce Platform
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 mt-2">
+               Donec rutrum congue leo eget malesuada. Vivamus magna justo, lacinia eget consectetur sed.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Shopify</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >React</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >API</span
+                >
+              </div>
+            </div>
+          </div>
+
+           <!-- Card 6 -->
+          <div
+            class="bg-[#13141a] rounded-2xl overflow-hidden shadow-md hover:shadow-white/20 transition-shadow duration-300 group transform hover:scale-105 hover:-translate-y-1 border border-[#282626] hover:border-[#4b4980]"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="./Image/portfolio-12.webp"
+                alt="Project Image"
+                class="w-full h-64 sm:h-56 md:h-60 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-4 sm:p-5 text-white">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-sm sm:text-xs md:text-sm px-2 py-1 bg-[rgba(82,82,92,0.5)] font-bold text-[#524dd3] rounded-full"
+                  >Fintech</span
+                >
+                <span class="text-sm text-[#fbbf24]"
+                  >4.8<i class="ri-star-fill"></i
+                ></span>
+              </div>
+              <h3 class="text-lg sm:text-xl md:text-xl font-semibold">
+              Fintech Mobile Solution
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 mt-2">
+              Cras ultricies ligula sed magna dictum porta. Proin eget tortor risus. Sed porttitor lectus nibh.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Swift</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Kotlin</span
+                >
+                <span
+                  class="text-xs bg-gray-700 hover:text-[#524dd3] px-2 py-1 rounded-full"
+                  >Blockchain</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Ready to start your next project?  -->
+    <div class="container mx-auto px-4">
+      <section
+        class="bg-gradient-to-r from-[#0c0c2d] to-[#121232] py-10 text-center text-white rounded-2xl my-10"
+      >
+        <div class="max-w-2xl mx-auto px-2 sm:px-4">
+          <!-- Heading -->
+          <h2
+            class="text-xl xs:text-2xl sm:text-3xl md:text-4xl font-bold mb-4"
+          >
+            Ready to start your next project?
+          </h2>
+
+          <!-- Paragraph -->
+          <p
+            class="text-xs xs:text-sm sm:text-base md:text-lg text-gray-300 mb-8"
+          >
+            Let's work together to bring your digital vision to life
+          </p>
+
+          <!-- Buttons -->
+          <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+            <a
+              href="#"
+              class="bg-[#524dd3] hover:bg-[#524dd3] text-white px-4 xs:px-5 sm:px-6 py-2 xs:py-3 sm:py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300"
+            >
+              Start a Project
+            </a>
+            <a
+              href="#"
+              class="border border-indigo-500 text-[#524dd3] hover:bg-[#524dd3] hover:text-white px-4 xs:px-5 sm:px-6 py-2 xs:py-3 sm:py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300"
+            >
+              View All Work
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- why us  -->
+    <div class="container mx-auto px-4">
+      <section class="text-center py-12 sm:py-16 px-2 sm:px-4">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-white">
+          Why Us
+        </h2>
+        <p
+          class="text-sm sm:text-base md:text-lg text-gray-400 max-w-xs sm:max-w-md md:max-w-xl mx-auto"
+        >
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </section>
+    </div>
+
+    <!-- Creative Excellence Proven Results Expert Team  -->
+    <div class="container mx-auto px-4">
+      <div
+        class="max-w-6xl mx-auto py-12 sm:py-16 px-2 sm:px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8"
+      >
+        <!-- Card 1 -->
+        <div
+          class="bg-[#1a1a3c] w-full h-auto sm:h-[450px] p-6 sm:p-8 rounded-2xl shadow-lg text-center transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl"
+        >
+          <div
+            class="flex justify-center items-center w-20 h-20 sm:w-22 sm:h-22 bg-gradient-to-r from-[#524dd3] to-[#c588d7] rounded-3xl mx-auto mb-4 sm:mb-6"
+          >
+            <i class="ri-palette-line text-white text-4xl sm:text-5xl"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-semibold mb-3 sm:mb-4 text-white">
+            Creative Excellence
+          </h3>
+          <p class="text-sm sm:text-gray-300 mb-4 sm:mb-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore.
+          </p>
+          <hr class="border-gray-700 mb-3 sm:mb-4" />
+          <p class="text-2xl sm:text-3xl font-bold text-[#524dd3]">95</p>
+          <p class="text-sm sm:text-gray-300">% Client Satisfaction</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-[#1a1a3c] w-full h-auto sm:h-[450px] p-6 sm:p-8 rounded-2xl shadow-lg text-center transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl"
+        >
+          <div
+            class="flex justify-center items-center w-20 h-20 sm:w-22 sm:h-22 bg-gradient-to-r from-[#524dd3] to-[#c588d7] rounded-3xl mx-auto mb-4 sm:mb-6"
+          >
+            <i class="ri-line-chart-line text-white text-4xl sm:text-5xl"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-semibold mb-3 sm:mb-4 text-white">
+            Proven Results
+          </h3>
+          <p class="text-sm sm:text-gray-300 mb-4 sm:mb-6">
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat duis aute irure dolor in
+            reprehenderit.
+          </p>
+          <hr class="border-gray-700 mb-3 sm:mb-4" />
+          <p class="text-2xl sm:text-3xl font-bold text-[#524dd3]">200</p>
+          <p class="text-sm sm:text-gray-300">% ROI Increase</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-[#1a1a3c] w-full h-auto sm:h-[450px] p-6 sm:p-8 rounded-2xl shadow-lg text-center transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl"
+        >
+          <div
+            class="flex justify-center items-center w-20 h-20 sm:w-22 sm:h-22 bg-gradient-to-r from-[#524dd3] to-[#c588d7] rounded-3xl mx-auto mb-4 sm:mb-6"
+          >
+            <i class="ri-award-line text-white text-3xl sm:text-4xl"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-semibold mb-3 sm:mb-4 text-white">
+            Expert Team
+          </h3>
+          <p class="text-sm sm:text-gray-300 mb-4 sm:mb-6">
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+            officia deserunt mollit anim id est laborum sed ut perspiciatis unde
+            omnis.
+          </p>
+          <hr class="border-gray-700 mb-3 sm:mb-4" />
+          <p class="text-2xl sm:text-3xl font-bold text-[#524dd3]">50</p>
+          <p class="text-sm sm:text-gray-300">+ Awards Won</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Leading Brands Choose Us or image part  -->
+    <div class="container mx-auto px-4">
+      <section class="bg-[#0d0d2b] text-white py-12 sm:py-16 px-2 sm:px-4">
+        <div
+          class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center"
+        >
+          <!-- Left Image -->
+          <div>
+            <img
+              src="./Image/illustration-14.webp"
+              alt="Team Work"
+              class="rounded-lg w-full h-auto"
+            />
+          </div>
+
+          <!-- Right Content -->
+          <div>
+            <h2 class="text-2xl sm:text-3xl md:text-3xl font-bold mb-4">
+              Why Leading Brands Choose Us
+            </h2>
+            <p class="text-sm sm:text-base md:text-lg text-gray-300 mb-8">
+              Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur excepteur sint occaecat.
+            </p>
+
+            <!-- Feature 1 -->
+            <div class="flex items-start space-x-3 sm:space-x-4 mb-4 sm:mb-6">
+              <div
+                class="w-8 h-8 sm:w-10 sm:h-10 flex justify-center items-center bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg"
+              >
+                <i
+                  class="ri-check-fill text-black font-bold text-sm sm:text-base"
+                ></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-semibold">
+                  Strategic Thinking
+                </h3>
+                <p class="text-xs sm:text-sm text-gray-400">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit sed do
+                  eiusmod tempor incididunt.
+                </p>
+              </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="flex items-start space-x-3 sm:space-x-4 mb-4 sm:mb-6">
+              <div
+                class="w-8 h-8 sm:w-10 sm:h-10 flex justify-center items-center bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg"
+              >
+                <i
+                  class="ri-check-fill text-black font-bold text-sm sm:text-base"
+                ></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-semibold">
+                  Data-Driven Approach
+                </h3>
+                <p class="text-xs sm:text-sm text-gray-400">
+                  Ut enim ad minim veniam quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea.
+                </p>
+              </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="flex items-start space-x-3 sm:space-x-4 mb-4 sm:mb-6">
+              <div
+                class="w-8 h-8 sm:w-10 sm:h-10 flex justify-center items-center bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg"
+              >
+                <i
+                  class="ri-check-fill text-black font-bold text-sm sm:text-base"
+                ></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-semibold">24/7 Support</h3>
+                <p class="text-xs sm:text-sm text-gray-400">
+                  Excepteur sint occaecat cupidatat non proident sunt in culpa
+                  qui officia deserunt mollit.
+                </p>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div
+              class="flex flex-col sm:flex-row justify-center sm:justify-start gap-3 sm:gap-4 mt-6"
+            >
+              <a
+                href="#"
+                class="bg-[#524dd3] hover:bg-[#524dd3] text-white px-6 py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300 w-full sm:w-auto text-center"
+              >
+                Start Your Project
+              </a>
+              <a
+                href="#"
+                class="border border-indigo-500 text-[#524dd3] hover:bg-[#524dd3] hover:text-white px-6 py-3 rounded-full font-semibold transition transform hover:-translate-y-1 hover:shadow-lg duration-300 w-full sm:w-auto text-center"
+              >
+                View Portfolio
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Testimonials  -->
+    <div class="container mx-auto px-4">
+      <div class="max-w-7xl mx-auto py-10">
+        <!-- Slider Container -->
+        <div class="flex flex-wrap justify-center gap-6">
+          <!-- Testimonial Card 1 -->
+          <div
+            class="bg-[#181638] rounded-2xl p-6 w-full sm:w-[300px] md:w-[350px] shadow-lg"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                src="./Image/60.webp"
+                alt="Amanda Rodriguez"
+                class="w-14 h-14 rounded-full border-2 border-white"
+              />
+              <div>
+                <h3 class="font-bold text-lg text-white">Amanda Rodriguez</h3>
+                <p class="text-sm text-gray-400">UX Researcher</p>
+                <div class="mt-3 text-[#fbbf24]">★★★★★</div>
+              </div>
+            </div>
+
+            <p class="mt-4 text-gray-200 text-sm sm:text-base">
+              Quis nostrud exercitation ullamco laboris ut aliquip ex ea commodo
+              consequat duis aute irure dolor in reprehenderit in voluptate
+              velit esse.
+            </p>
+
+            <div
+              class="mt-6 border-t border-gray-700 pt-4 flex flex-col sm:flex-row sm:justify-between gap-2"
+            >
+              <span
+                class="bg-[#2d2b4a] text-purple-300 text-xs sm:text-sm px-3 py-1 rounded-full flex items-center gap-1"
+              >
+                <i class="ri-building-4-line"></i> UserFirst
+              </span>
+              <span
+                class="text-[#10b981] text-xs sm:text-sm font-semibold flex items-center gap-1"
+              >
+                <i class="ri-verified-badge-fill"></i> Verified
+              </span>
+            </div>
+          </div>
+
+          <!-- Testimonial Card 2 -->
+          <div
+            class="bg-[#181638] rounded-2xl p-6 w-full sm:w-[300px] md:w-[350px] shadow-lg"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                src="./Image/67.webp"
+                alt="Jennifer Martinez"
+                class="w-14 h-14 rounded-full border-2 border-white"
+              />
+              <div>
+                <h3 class="font-bold text-lg text-white">Jennifer Martinez</h3>
+                <p class="text-sm text-gray-400">Product Designer</p>
+                <div class="mt-3 text-[#fbbf24]">★★★★★☆</div>
+              </div>
+            </div>
+
+            <p class="mt-4 text-gray-200 text-sm sm:text-base">
+              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+              officia deserunt mollit anim id est laborum consectetur adipiscing
+              elit.
+            </p>
+
+            <div
+              class="mt-6 border-t border-gray-700 pt-4 flex flex-col sm:flex-row sm:justify-between gap-2"
+            >
+              <span
+                class="bg-[#2d2b4a] text-purple-300 text-xs sm:text-sm px-3 py-1 rounded-full flex items-center gap-1"
+              >
+                <i class="ri-building-4-line"></i> TechCorp
+              </span>
+              <span
+                class="text-[#10b981] text-xs sm:text-sm font-semibold flex items-center gap-1"
+              >
+                <i class="ri-verified-badge-fill"></i> Verified
+              </span>
+            </div>
+          </div>
+
+          <!-- Testimonial Card 3 -->
+          <div
+            class="bg-[#181638] rounded-2xl p-6 w-full sm:w-[300px] md:w-[350px] shadow-lg"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                src="./Image/69.webp"
+                alt="Alexander Chen"
+                class="w-14 h-14 rounded-full border-2 border-white"
+              />
+              <div>
+                <h3 class="font-bold text-lg text-white">Alexander Chen</h3>
+                <p class="text-sm text-gray-400">Frontend Engineer</p>
+                <div class="mt-3 text-[#fbbf24]">★★★★★</div>
+              </div>
+            </div>
+
+            <p class="mt-4 text-gray-200 text-sm sm:text-base">
+              Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip.
+            </p>
+
+            <div
+              class="mt-6 border-t border-gray-700 pt-4 flex flex-col sm:flex-row sm:justify-between gap-2"
+            >
+              <span
+                class="bg-[#2d2b4a] text-purple-300 text-xs sm:text-sm px-3 py-1 rounded-full flex items-center gap-1"
+              >
+                <i class="ri-building-4-line"></i> InnovateLab
+              </span>
+              <span
+                class="text-[#10b981] text-xs sm:text-sm font-semibold flex items-center gap-1"
+              >
+                <i class="ri-verified-badge-fill"></i> Verified
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination dots -->
+        <div class="flex justify-center mt-6 space-x-2">
+          <div class="w-3 h-3 bg-[#2b26b8] rounded-full"></div>
+          <div class="w-3 h-3 bg-[#524dd3] rounded-full"></div>
+          <div class="w-3 h-3 bg-[#524dd3] rounded-full"></div>
+          <div class="w-3 h-3 bg-[#524dd3] rounded-full"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Team  -->
+    <div class="container mx-auto px-4">
+      <section class="text-center py-12 sm:py-16 px-2 sm:px-4">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-white">
+          Team
+        </h2>
+        <p
+          class="text-xs sm:text-sm md:text-base text-gray-400 max-w-full sm:max-w-lg md:max-w-xl mx-auto"
+        >
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </section>
+    </div>
+
+    <!-- Meet Our Exceptional Team  -->
+    <div class="container mx-auto px-4">
+      <section class="bg-[#0b0b28] mt-8 text-white py-12 sm:py-16 px-2 sm:px-6">
+        <div
+          class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 items-center"
+        >
+          <!-- Left Content -->
+          <div>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+              Meet Our Exceptional Team
+            </h2>
+            <p
+              class="text-xs sm:text-sm md:text-base text-gray-500 mb-6 sm:mb-8"
+            >
+              Temporibus autem quibusdam et aut officiis debitis aut rerum
+              necessitatibus saepe eveniet ut et voluptates repudiandae sint et
+              molestiae non recusandae.
+            </p>
+
+            <!-- Stats -->
+            <div
+              class="flex flex-col sm:flex-row sm:justify-start gap-4 sm:gap-10 text-center sm:text-left"
+            >
+              <div>
+                <h3
+                  class="text-xl sm:text-2xl md:text-3xl font-bold text-indigo-400"
+                >
+                  50+
+                </h3>
+                <p class="text-gray-500 uppercase text-xs sm:text-sm">
+                  Team Members
+                </p>
+              </div>
+              <div>
+                <h3
+                  class="text-xl sm:text-2xl md:text-3xl font-bold text-indigo-400"
+                >
+                  8
+                </h3>
+                <p class="text-gray-500 uppercase text-xs sm:text-sm">
+                  Departments
+                </p>
+              </div>
+              <div>
+                <h3
+                  class="text-xl sm:text-2xl md:text-3xl font-bold text-indigo-400"
+                >
+                  15+
+                </h3>
+                <p class="text-gray-500 uppercase text-xs sm:text-sm">
+                  Countries
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side Images -->
+          <div class="grid grid-cols-2 gap-4 sm:gap-6 justify-center">
+            <!-- Image 1 -->
+            <div
+              class="w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 overflow-hidden bg-white rounded-[60%_40%_70%_30%/60%_30%_70%_40%] mx-auto"
+            >
+              <img
+                src="./Image/71.webp"
+                alt="Team Member"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <!-- Image 2 -->
+            <div
+              class="w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 overflow-hidden bg-white rounded-[40%_60%_30%_70%/50%_40%_70%_50%] mx-auto"
+            >
+              <img
+                src="./Image/72.webp"
+                alt="Team Member"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <!-- Image 3 -->
+            <div
+              class="w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 overflow-hidden bg-white rounded-[30%_70%_40%_60%/50%_60%_40%_50%] mx-auto"
+            >
+              <img
+                src="./Image/73.webp"
+                alt="Team Member"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <!-- Image 4 -->
+            <div
+              class="w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 overflow-hidden bg-white rounded-[60%_30%_40%_70%/60%_50%_40%_50%] mx-auto"
+            >
+              <img
+                src="./Image/74.webp"
+                alt="Team Member"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <h3
+          class="text-center text-xl sm:text-2xl md:text-3xl font-semibold mt-8 sm:mt-12"
+        >
+          Leadership Teams
+        </h3>
+      </section>
+    </div>
+
+    <!-- Leadership Team  -->
+
+    <div class="container mx-auto px-4">
+      <div
+        class="flex flex-col sm:flex-row flex-wrap justify-center gap-6 bg-[#0a0a2a] min-h-screen items-center p-6"
+      >
+        <!-- Card 1 -->
+        <div
+          class="bg-[#111132] rounded-2xl overflow-hidden shadow-[0_-6px_12px_rgba(0,0,0,0.5),0_6px_12px_rgba(0,0,0,0.5)] hover:shadow-[0_-12px_20px_rgba(0,0,0,0.7),0_12px_20px_rgba(0,0,0,0.7)] transition duration-300 transform hover:scale-105 w-full sm:w-[320px] md:w-[350px] lg:w-[380px]"
+        >
+          <img
+            src="./Image/person-f-14.webp"
+            alt="Jennifer"
+            class="w-full h-60 object-cover"
+          />
+          <div class="p-6 text-center">
+            <h2 class="text-white text-lg sm:text-xl font-semibold">
+              Jennifer Walsh
+            </h2>
+            <p class="text-[#524dd3] font-medium text-sm sm:text-base">
+              Chief Executive Officer
+            </p>
+            <p class="text-gray-300 mt-3 text-xs sm:text-sm">
+              Excepteur sint occaecat cupidatat non proident sunt in culpa qui
+              officia deserunt mollit anim id.
+            </p>
+            <div class="flex justify-center gap-4 mt-5">
+              <a
+                href="#"
+                class="bg-[#1a1a3a] text-[#524dd3] p-2 rounded-lg hover:bg-[#524dd3] hover:text-white transition"
+              >
+                <i class="ri-mail-line"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-[#1a1a3a] p-2 text-[#524dd3] rounded-lg hover:bg-[#524dd3] hover:text-white transition"
+              >
+                <i class="ri-linkedin-box-fill"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-[#111132] rounded-2xl overflow-hidden shadow-[0_-6px_12px_rgba(0,0,0,0.5),0_6px_12px_rgba(0,0,0,0.5)] hover:shadow-[0_-12px_20px_rgba(0,0,0,0.7),0_12px_20px_rgba(0,0,0,0.7)] transition duration-300 transform hover:scale-105 w-full sm:w-[320px] md:w-[350px] lg:w-[380px]"
+        >
+          <img
+            src="./Image/person-m-13.webp"
+            alt="Robert"
+            class="w-full h-60 object-cover"
+          />
+          <div class="p-6 text-center">
+            <h2 class="text-white text-lg sm:text-xl font-semibold">
+              Robert Martinez
+            </h2>
+            <p class="text-[#524dd3] font-medium text-sm sm:text-base">
+              Chief Technology Officer
+            </p>
+            <p class="text-gray-300 mt-3 text-xs sm:text-sm">
+              Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+              ut enim ad minim veniam quis.
+            </p>
+            <div class="flex justify-center gap-4 mt-5">
+              <a
+                href="#"
+                class="bg-[#1a1a3a] text-[#524dd3] p-2 rounded-lg hover:bg-[#524dd3] hover:text-white transition"
+              >
+                <i class="ri-mail-line"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-[#1a1a3a] p-2 text-[#524dd3] rounded-lg hover:bg-[#524dd3] hover:text-white transition"
+              >
+                <i class="ri-github-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-[#111132] rounded-2xl overflow-hidden shadow-[0_-6px_12px_rgba(0,0,0,0.5),0_6px_12px_rgba(0,0,0,0.5)] hover:shadow-[0_-12px_20px_rgba(0,0,0,0.7),0_12px_20px_rgba(0,0,0,0.7)] transition duration-300 transform hover:scale-105 w-full sm:w-[320px] md:w-[350px] lg:w-[380px]"
+        >
+          <img
+            src="./Image/person-f-5.webp"
+            alt="Lisa"
+            class="w-full h-60 object-cover"
+          />
+          <div class="p-6 text-center">
+            <h2 class="text-white text-lg sm:text-xl font-semibold">
+              Lisa Thompson
+            </h2>
+            <p class="font-medium text-[#524dd3] text-sm sm:text-base">
+              Head of Operations
+            </p>
+            <p class="text-gray-300 mt-3 text-xs sm:text-sm">
+              Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur.
+            </p>
+            <div class="flex justify-center gap-4 mt-5">
+              <a
+                href="#"
+                class="bg-[#1a1a3a] text-[#524dd3] p-2 rounded-lg hover:bg-[#524dd3] hover:text-white transition"
+              >
+                <i class="ri-mail-line"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-[#1a1a3a] p-2 text-[#524dd3] rounded-lg hover:bg-[#524dd3] hover:text-white transition"
+              >
+                <i class="ri-twitter-fill"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination Dots -->
+      <div class="flex justify-center mt-6 space-x-2">
+        <div class="w-3 h-3 bg-[#2b26b8] rounded-full"></div>
+        <div class="w-3 h-3 bg-[#524dd3] rounded-full"></div>
+        <div class="w-3 h-3 bg-[#524dd3] rounded-full"></div>
+        <div class="w-3 h-3 bg-[#524dd3] rounded-full"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
